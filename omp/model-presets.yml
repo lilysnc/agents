@@ -113,3 +113,31 @@ modelPresets:
       designer: anthropic/claude-sonnet-5-6:medium
       image: openai-codex/gpt-image-2
     defaultThinkingLevel: medium
+  gemini-carbon:
+    modelRoles:
+      default: google-ai-ultra/gemini-4-carbon:medium
+      smol: google-ai-ultra/gemini-4-carbon:low
+      slow: google-ai-ultra/gemini-4-carbon:high
+      plan: google-ai-ultra/gemini-4-carbon:high
+      task: google-ai-ultra/gemini-4-carbon:medium
+      advisor: google-ai-ultra/gemini-4-carbon:high
+      commit: google-ai-ultra/gemini-4-carbon:low
+      tiny: google-ai-ultra/gemini-4-carbon:low
+      vision: google-ai-ultra/gemini-4-carbon:medium
+      designer: google-ai-ultra/gemini-4-carbon:medium
+      image: openai-codex/gpt-image-2
+    defaultThinkingLevel: medium
+  gemini-neon:
+    modelRoles:
+      default: google-ai-ultra/gemini-4-neon:medium
+      smol: google-ai-ultra/gemini-4-neon:low
+      slow: google-ai-ultra/gemini-4-neon:high
+      plan: google-ai-ultra/gemini-4-neon:high
+      task: google-ai-ultra/gemini-4-neon:medium
+      advisor: google-ai-ultra/gemini-4-neon:xhigh
+      commit: google-ai-ultra/gemini-4-neon:low
+      tiny: google-ai-ultra/gemini-4-neon:low
+      vision: google-ai-ultra/gemini-4-neon:medium
+      designer: google-ai-ultra/gemini-4-neon:medium
+      image: openai-codex/gpt-image-2
+    defaultThinkingLevel: medium
